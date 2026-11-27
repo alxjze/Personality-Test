@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Psikologia Career — Competitive Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+  :root { --ink:#101d42; --muted:#53627f; --blue:#1467ed; --soft:#eaf3ff; --line:#dce8fb; --green:#1f9d62; --red:#c2410c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.55; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1 { font-size: 26pt; letter-spacing: -0.045em; line-height: 1.05; margin: 10px 0 6px; font-weight: 850; }
+  h1 span { color: var(--blue); }
+  h2 { font-size: 15pt; letter-spacing: -0.035em; margin: 22px 0 8px; font-weight: 850; break-after: avoid; }
+  h2 .n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: var(--blue); color: #fff; font-size: 9.5pt; margin-right: 8px; vertical-align: 2px; }
+  h3 { font-size: 11.5pt; margin: 0 0 4px; letter-spacing: -0.02em; }
+  p { margin: 0 0 8px; }
+  .muted { color: var(--muted); } .small { font-size: 8.5pt; }
+  .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 850; letter-spacing: -.05em; font-size: 12pt; }
+  .mark { width: 20px; height: 20px; border-radius: 7px 7px 7px 2px; transform: rotate(-8deg); background: linear-gradient(145deg,#32a5ff,#0754dc); display: inline-grid; place-items: center; }
+  .mark svg { transform: rotate(8deg); }
+  .brand b { color: var(--blue); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+  .pill { display: inline-block; padding: 3px 9px; border-radius: 999px; background: var(--soft); color: #0757d9; font-size: 8.5pt; font-weight: 700; }
+  .card { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: #fff; break-inside: avoid; }
+  .callout { background: var(--soft); border: 1px solid #c8defe; border-radius: 12px; padding: 12px 14px; break-inside: avoid; }
+  .warn { background: #fff7ed; border-color: #fbd9b0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  ul { margin: 4px 0 8px; padding-left: 18px; } li { margin: 2px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; break-inside: auto; }
+  th, td { border-bottom: 1px solid #e6eefb; padding: 6px 7px; text-align: left; vertical-align: top; }
+  th { background: #f3f8ff; color: var(--muted); font-size: 8.5pt; }
+  tr { break-inside: avoid; }
+  td.c, th.c { text-align: center; vertical-align: middle; }
+  tr.us td { background: #eef5ff; }
+  .dot { display:inline-block; width:11px; height:11px; border-radius:50%; border:2px solid var(--ink); vertical-align:middle; }
+  .full { background: var(--ink); } .half { background: linear-gradient(90deg, var(--ink) 50%, #fff 50%); } .none { background:#fff; border-color:#a8b3c7; }
+  .q { font-weight: 800; color: var(--muted); }
+  figure { margin: 0; break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid var(--line); border-radius: 10px; display: block; box-shadow: 0 6px 16px rgba(28,82,164,.10); }
+  figcaption { font-size: 8.5pt; color: var(--muted); margin-top: 5px; line-height: 1.4; }
+  figcaption b { color: var(--ink); }
+  .map { position: relative; height: 300px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(#fff,#fff) padding-box; overflow: hidden; break-inside: avoid; }
+  .map .axis-x, .map .axis-y { position: absolute; background: #c9d8f1; }
+  .map .axis-x { left: 30px; right: 30px; top: 50%; height: 2px; }
+  .map .axis-y { top: 24px; bottom: 24px; left: 50%; width: 2px; }
+  .map .lbl { position: absolute; font-size: 8pt; color: var(--muted); font-weight: 700; }
+  .map .pt { position: absolute; transform: translate(-50%,-50%); padding: 4px 9px; border-radius: 999px; font-size: 8.5pt; font-weight: 800; background: #fff; border: 1.5px solid #9fb6dc; white-space: nowrap; }
+  .map .pt.us { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .page-break { break-before: page; }
+  .src li { font-size: 8.5pt; word-break: break-word; }
+</style>
+</head>
+<body>
+
+<div class="brand"><span class="mark"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 17.7 8.1 7.6a2.6 2.6 0 0 1 4.1-1.6l4.2 3.2a2.4 2.4 0 0 1-.7 4.2l-5.6 1.7" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Psikologia <b>Career</b></div>
+<h1>Competitive Brief: <span>platform pengembangan karier</span> untuk mahasiswa & fresh graduate di Indonesia</h1>
+<div class="meta"><span class="pill">Per 27 November 2026</span><span class="pill">Fokus: fitur, positioning, harga</span><span class="pill">Untuk: strategi produk & pitch deck</span></div>
+
+<div class="callout">
+  <h3>Ringkasan eksekutif</h3>
+  <ul>
+    <li><b>Pesaing paling langsung adalah Dealls</b>: gratis bagi pencari kerja, punya AI CV Reviewer dan mentoring 1-on-1, dan mengklaim 10 juta+ pengguna (rilis Dealls, Okt 2025). Kekuatannya ada pada lowongan dan jaringan perusahaan.</li>
+    <li><b>Job board (Jobstreet, Glints, Kalibrr) dan LinkedIn</b> memakai AI terutama untuk mencocokkan kandidat dengan lowongan, bukan untuk membantu pengguna memahami dirinya.</li>
+    <li><b>Tes minat bakat dan konseling psikolog</b> kuat di sisi pemahaman diri, tetapi berhenti di hasil tes: tidak menyambung ke CV dan latihan interview.</li>
+    <li><b>Celah yang bisa ditempati Psikologia Career</b>: alur "mengenal diri → arah karier → CV → interview" dalam satu produk berbahasa Indonesia, dengan konteks refleksi yang dipakai ulang oleh AI.</li>
+    <li><b>Kelemahan kita saat ini</b>: belum ada pengguna, AI masih mode simulasi, kuesioner belum tervalidasi, dan tidak ada lowongan kerja. Strategi: jangan bersaing di lowongan; jadilah "langkah sebelum melamar" dan masuk lewat kampus.</li>
+  </ul>
+</div>
+<p class="small muted" style="margin-top:8px">Metode: riset web atas halaman produk, rilis pers, dan liputan media. Penilaian pesaing didasarkan pada klaim publik, <b>bukan uji langsung</b>; tanda "?" berarti belum terverifikasi. Analisis kompetitif cepat basi — tinjau ulang tiap kuartal.</p>
+
+<h2><span class="n">1</span>Lanskap kompetitif</h2>
+<table>
+  <tr><th style="width:22%">Level</th><th style="width:30%">Pemain</th><th>Cara mereka menyelesaikan kebutuhan</th></tr>
+  <tr><td><b>Langsung</b></td><td>Dealls (PT SejutaCita Anak Muda Indonesia)</td><td>Platform karier anak muda: lowongan, AI CV Reviewer, mentoring gratis.</td></tr>
+  <tr><td><b>Tidak langsung</b></td><td>Jobstreet by SEEK, Glints, Kalibrr, LinkedIn Premium Career</td><td>Mencari & mencocokkan lowongan; fitur AI fokus pada matching dan profil.</td></tr>
+  <tr><td><b>Tidak langsung (psikologi)</b></td><td>Tes minat bakat online (mis. Guru Inovatif), aplikasi konseling karier (mis. Teman Bakat), psikolog praktik</td><td>Asesmen minat/bakat dan konseling dengan profesional; berbayar per paket/sesi.</td></tr>
+  <tr><td><b>Pengganti</b></td><td>ChatGPT & AI umum, career center (CDC) kampus, senior/mentor, YouTube</td><td>Gratis atau melekat di kampus; tidak terpersonalisasi atau tidak terstruktur.</td></tr>
+  <tr><td><b>Berdekatan</b></td><td>Platform edukasi (mis. kelas skill) & psikologi kesehatan mental</td><td>Bisa menambah modul karier kapan saja karena basis penggunanya mirip.</td></tr>
+</table>
+
+<h2><span class="n">2</span>Profil pesaing</h2>
+<div class="grid2">
+  <div class="card"><h3>Dealls</h3><p class="small muted">"Loker & Konsul CV" — platform rekrutmen & pengembangan karier anak muda.</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> gratis bagi pencari kerja; mentoring 1-on-1 gratis; AI CV Reviewer (skor dalam ±1 menit); basis pengguna besar (klaim 10 jt+); sisi perusahaan (ATS) sebagai sumber uang.</p>
+    <p class="small"><b style="color:var(--red)">Lemah / belum terlihat:</b> tidak terlihat asesmen minat/nilai berbasis psikologi; fokus pada lowongan, bukan eksplorasi arah karier. Angka pengguna & perusahaan berbeda-beda antar halaman (750+ s.d. 2.000+ perusahaan).</p></div>
+  <div class="card"><h3>Jobstreet · Glints · Kalibrr</h3><p class="small muted">Job board besar dengan AI untuk rekrutmen.</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> volume lowongan; kepercayaan perusahaan; AI untuk mencocokkan kandidat (Jobstreet), menyaring kandidat (Glints), dan rekomendasi skill profil (Kalibrr).</p>
+    <p class="small"><b style="color:var(--red)">Lemah:</b> AI berorientasi pemberi kerja; tidak ada refleksi diri; tidak ditemukan bukti latihan interview AI untuk pencari kerja. Ada "AI Resume Checker" di Cake (terkait Glints).</p></div>
+  <div class="card"><h3>LinkedIn Premium Career</h3><p class="small muted">Langganan premium jejaring profesional global.</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> jaringan global, InMail, AI untuk menulis pesan; uji coba 1 bulan.</p>
+    <p class="small"><b style="color:var(--red)">Lemah:</b> mahal untuk mahasiswa (US$29,99–39,99/bulan menurut berbagai sumber); memerlukan kartu kredit; tidak berbahasa & berkonteks Indonesia secara khusus.</p></div>
+  <div class="card"><h3>Tes minat bakat & konseling psikolog</h3><p class="small muted">Contoh: Guru Inovatif (±Rp75.000/paket), Teman Bakat (konseling online).</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> kredibilitas psikologi; pendampingan profesional manusia.</p>
+    <p class="small"><b style="color:var(--red)">Lemah:</b> berhenti pada hasil tes/sesi; tidak ada tindak lanjut CV & interview; biaya per sesi; jadwal terbatas.</p></div>
+  <div class="card"><h3>ChatGPT & AI umum</h3><p class="small muted">Pengganti paling mudah: gratis dan serba bisa.</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> fleksibel, cepat, tanpa biaya awal.</p>
+    <p class="small"><b style="color:var(--red)">Lemah:</b> tanpa struktur, tanpa riwayat progres, perlu pengguna tahu cara bertanya; bisa mengarang isi CV.</p></div>
+  <div class="card"><h3>Career center (CDC) kampus</h3><p class="small muted">Layanan gratis bagi mahasiswa.</p>
+    <p class="small"><b style="color:var(--green)">Kuat:</b> dipercaya, dekat dengan mahasiswa, punya jaringan alumni & perusahaan.</p>
+    <p class="small"><b style="color:var(--red)">Lemah:</b> kapasitas konselor terbatas; jarang punya alat digital personal. <b>Ini calon mitra, bukan hanya pesaing.</b></p></div>
+</div>
+
+<h2 class="page-break"><span class="n">3</span>Perbandingan fitur</h2>
+<table>
+  <tr><th>Kemampuan</th><th class="c">Psikologia Career</th><th class="c">Dealls</th><th class="c">Job board</th><th class="c">LinkedIn Prem.</th><th class="c">Tes / psikolog</th><th class="c">ChatGPT</th></tr>
+  <tr class="us"><td>Refleksi minat, keterampilan, nilai</td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>Laporan & rekomendasi area karier</td><td class="c"><span class="dot full"></span></td><td class="c q">?</td><td class="c"><span class="dot none"></span></td><td class="c q">?</td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>AI CV review terhadap target posisi</td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot half"></span></td><td class="c q">?</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>Latihan interview + feedback STAR</td><td class="c"><span class="dot full"></span></td><td class="c q">?</td><td class="c q">?</td><td class="c q">?</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>Asisten AI yang memakai konteks pengguna</td><td class="c"><span class="dot full"></span></td><td class="c q">?</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot half"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>Lowongan kerja</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td></tr>
+  <tr><td>Mentor / psikolog manusia</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td></tr>
+  <tr><td>Privasi: persetujuan & hapus data mandiri</td><td class="c"><span class="dot full"></span></td><td class="c q">?</td><td class="c q">?</td><td class="c q">?</td><td class="c q">?</td><td class="c"><span class="dot half"></span></td></tr>
+  <tr><td>Harga bagi pengguna</td><td class="c">Gratis / Rp29rb*</td><td class="c">Gratis</td><td class="c">Gratis</td><td class="c">US$30–40/bln</td><td class="c">±Rp75rb+</td><td class="c">Gratis / berbayar</td></tr>
+</table>
+<p class="small muted"><span class="dot full"></span> kuat · <span class="dot half"></span> terbatas · <span class="dot none"></span> tidak ada · <b>?</b> belum terverifikasi. *Harga Premium masih usulan. Fitur AI Psikologia Career saat ini berjalan dalam mode simulasi berlabel sampai kunci API dipasang; kuesioner belum tervalidasi secara psikometrik.</p>
+
+<h2><span class="n">4</span>Peta posisi</h2>
+<div class="map">
+  <div class="axis-x"></div><div class="axis-y"></div>
+  <span class="lbl" style="left:34px;top:calc(50% + 6px)">← Mencari lowongan</span>
+  <span class="lbl" style="right:34px;top:calc(50% + 6px)">Memahami diri →</span>
+  <span class="lbl" style="left:calc(50% + 8px);top:8px">Terpandu & personal ↑</span>
+  <span class="lbl" style="left:calc(50% + 8px);bottom:8px">Umum & swalayan ↓</span>
+  <span class="pt us" style="left:74%;top:24%">Psikologia Career</span>
+  <span class="pt" style="left:30%;top:32%">Dealls</span>
+  <span class="pt" style="left:18%;top:70%">Jobstreet · Glints · Kalibrr</span>
+  <span class="pt" style="left:30%;top:56%">LinkedIn Premium</span>
+  <span class="pt" style="left:80%;top:42%">Tes minat / psikolog</span>
+  <span class="pt" style="left:62%;top:80%">ChatGPT</span>
+  <span class="pt" style="left:58%;top:12%">CDC kampus</span>
+</div>
+<p class="small muted" style="margin-top:6px">Posisi bersifat kualitatif, disusun dari klaim publik masing-masing produk.</p>
+
+<h2><span class="n">5</span>Analisis positioning</h2>
+<div class="grid2">
+  <div class="card"><h3>Pernyataan positioning Psikologia Career</h3><p class="small">Untuk <b>mahasiswa tingkat akhir dan fresh graduate</b> yang belum yakin arah kariernya, Psikologia Career adalah <b>platform pengembangan karier berbasis refleksi diri</b> yang mengubah pemahaman diri menjadi arah, CV, dan jawaban interview yang lebih kuat. Tidak seperti job board dan Dealls yang berangkat dari lowongan, kami berangkat dari <b>siapa dirimu</b> — lalu membawamu sampai siap melamar.</p></div>
+  <div class="card"><h3>Arsitektur pesan</h3><ul class="small">
+    <li><b>Kategori:</b> pengembangan karier (bukan job board).</li>
+    <li><b>Pembeda:</b> psikologi + AI dalam satu alur, berbahasa Indonesia.</li>
+    <li><b>Janji:</b> "Kenali potensimu. Bangun kariermu."</li>
+    <li><b>Bukti yang dibutuhkan:</b> MVP live (ada); hasil pilot kampus, testimoni nyata, validasi psikolog (belum ada).</li></ul></div>
+</div>
+<div class="grid3" style="margin-top:10px">
+  <div class="card"><h3 style="color:var(--green)">Posisi yang belum diklaim</h3><p class="small">"Dari mengenal diri sampai siap interview" — belum ada pemain yang menguasai alur ini secara utuh.</p></div>
+  <div class="card"><h3 style="color:#9a4b00">Posisi yang sudah ramai</h3><p class="small">"AI CV checker" dan "lowongan untuk fresh graduate" — klaim ini sudah dibuat banyak pemain dan kehilangan daya beda.</p></div>
+  <div class="card"><h3 style="color:var(--blue)">Posisi yang sedang muncul</h3><p class="small">Kepercayaan & privasi AI: persetujuan eksplisit, tanpa mengarang isi CV, label simulasi yang jujur.</p></div>
+</div>
+
+<h2><span class="n">6</span>Mockup Psikologia Career</h2>
+<p class="small muted">Tangkapan layar asli dari MVP (psikologia-career.vercel.app), diambil 27 November 2026 dengan akun dan data contoh.</p>
+<div class="grid2">
+  <figure><img src="mockups/01-landing.jpg" alt=""><figcaption><b>Halaman depan</b> — menyampaikan janji "Kenali Potensimu. Bangun Kariermu." dan bisa dicoba tanpa akun. <i>Pembeda: titik masuk tanpa hambatan pendaftaran.</i></figcaption></figure>
+  <figure><img src="mockups/02-refleksi.jpg" alt=""><figcaption><b>Refleksi Karier</b> — 37 pertanyaan dalam 5 kategori, progres & simpan otomatis. <i>Pembeda: berangkat dari diri, bukan dari lowongan.</i></figcaption></figure>
+  <figure><img src="mockups/03-laporan.jpg" alt=""><figcaption><b>Laporan Refleksi</b> — gambaran diri, kecenderungan karier, contoh peran, dan langkah berikutnya. <i>Pembeda: hasil langsung diubah menjadi tindakan.</i></figcaption></figure>
+  <figure><img src="mockups/04-ai-assistant.jpg" alt=""><figcaption><b>AI Career Assistant</b> — memakai konteks refleksi; jawaban simulasi diberi label jujur. <i>Pembeda terhadap ChatGPT: konteks & riwayat tersimpan.</i></figcaption></figure>
+  <figure><img src="mockups/05-cv-reviewer.jpg" alt=""><figcaption><b>CV Reviewer</b> — skor estimasi 5 kriteria, saran, relevansi skill, perbaikan bullet. <i>Paritas dengan Dealls; pembeda: tidak mengarang pengalaman, persetujuan setiap analisis.</i></figcaption></figure>
+  <figure><img src="mockups/06-interview.jpg" alt=""><figcaption><b>Persiapan Interview</b> — pertanyaan sesuai posisi dan feedback STAR per jawaban. <i>Pembeda: belum terlihat pada pesaing lokal yang diriset.</i></figcaption></figure>
+  <figure><img src="mockups/07-dashboard.jpg" alt=""><figcaption><b>Dashboard</b> — progres pengembangan karier 5 tahap dan langkah yang disarankan.</figcaption></figure>
+  <figure><img src="mockups/08-mobile-landing.jpg" alt="" style="max-height:250px;width:auto;margin:auto"><figcaption><b>Tampilan mobile</b> — responsif tanpa aplikasi terpisah.</figcaption></figure>
+</div>
+
+<h2><span class="n">7</span>Peluang</h2>
+<ul>
+  <li><b>Masalah salah-cocok besar dan terukur:</b> ±35% pemuda bekerja tidak sesuai tingkat pendidikannya (BPS Sakernas 2024), dan TPT lulusan universitas 6,23% (Feb 2025) — tertinggi di antara jenjang pendidikan per Mei 2026.</li>
+  <li><b>Kampus butuh alat digital:</b> kapasitas konselor CDC terbatas; lisensi kampus menjadi jalur B2B yang tidak bersaing langsung dengan aplikasi gratis.</li>
+  <li><b>Interview STAR berbahasa Indonesia</b> belum terlihat ditawarkan secara terstruktur oleh pesaing lokal yang diriset.</li>
+  <li><b>Biaya AI turun:</b> free tier Gemini/Groq memungkinkan MVP berjalan nyaris tanpa biaya AI pada tahap awal.</li>
+</ul>
+<h2><span class="n">8</span>Ancaman</h2>
+<ul>
+  <li><b>Dealls menambah asesmen minat berbasis psikologi.</b> Dengan basis pengguna besar dan produk gratis, ini skenario terburuk — kita kehilangan pembeda utama.</li>
+  <li><b>Job board & LinkedIn</b> terus berinvestasi di AI; fitur latihan interview bisa muncul sebagai fitur gratis.</li>
+  <li><b>ChatGPT sebagai pengganti</b> yang "cukup baik" bagi pengguna yang paham teknologi.</li>
+  <li><b>Kepercayaan & regulasi:</b> klaim psikologis yang berlebihan atau insiden data pribadi (UU PDP) dapat merusak brand.</li>
+</ul>
+
+<h2><span class="n">9</span>Implikasi strategis</h2>
+<table>
+  <tr><th style="width:24%">Keputusan</th><th>Apa yang dilakukan</th></tr>
+  <tr><td><b>Bangun / percepat</b></td><td>Validasi kuesioner bersama psikolog berizin; aktifkan AI produksi (Gemini free tier); pilot dengan 1–3 career center; laporan yang bisa dibagikan.</td></tr>
+  <tr><td><b>Berbeda (differentiate)</b></td><td>Alur refleksi → laporan → CV → interview; konteks refleksi di semua fitur AI; interview STAR; privasi sebagai fitur.</td></tr>
+  <tr><td><b>Setara (parity)</b></td><td>Kualitas AI CV review setara Dealls; harga mulai gratis.</td></tr>
+  <tr><td><b>Tunda / jangan</b></td><td>Lowongan kerja & ATS (wilayah Dealls/job board); aplikasi mobile native; mentoring manusia skala besar.</td></tr>
+  <tr><td><b>Positioning</b></td><td>"Langkah sebelum melamar" — bermitra (bukan bersaing) dengan job board, misalnya tautan ke lowongan setelah laporan.</td></tr>
+  <tr><td><b>Pantau tiap bulan</b></td><td>Changelog & rilis Dealls, Jobstreet, Glints, Kalibrr; harga LinkedIn Premium di Indonesia; fitur karier di platform edukasi; lowongan kerja pesaing (sinyal arah: psikolog, AI, B2B kampus).</td></tr>
+</table>
+
+<h2><span class="n">10</span>Kelemahan kita (jujur)</h2>
+<div class="callout warn"><ul style="margin:0">
+  <li>Belum ada pengguna, testimoni nyata, atau pendapatan — semua testimoni di situs diberi label "contoh".</li>
+  <li>AI masih mode simulasi; kualitas jawaban AI produksi belum diukur.</li>
+  <li>Kuesioner & pemetaan area karier bersifat editorial, belum tervalidasi psikometrik.</li>
+  <li>Tim satu orang; belum ada psikolog advisor.</li>
+</ul></div>
+
+<h2 class="page-break"><span class="n">11</span>Sumber</h2>
+<ol class="src">
+  <li>Dealls — "Dealls Lampaui 10 Juta+ Pengguna" (rilis Dealls, 27 Okt 2025): https://dealls.com/pengembangan-karir/dealls-lampaui-10-juta-pengguna · Tentang Dealls: https://dealls.com/about · App Store "Dealls Jobs: Loker & Konsul CV": https://apps.apple.com/app/id1624585434</li>
+  <li>Jobstreet AI-powered platform: https://id.jobstreet.com/about/news/article/ai-powered-platform-launch · IndoTelko: https://www.indotelko.com/read/1790115589/IndoTelko.com</li>
+  <li>Glints AI recruitment (DailySocial): https://en.dailysocial.id/post/glints-ai-recruitment-platform · Cake AI tools: https://www.cake.me/resources/job-searching-guide/tool-ai-pencarian-kerja</li>
+  <li>Kalibrr AI profile & skill recommendations: https://www.kalibrr.id/blog/whats-new-on-kalibrr-ai-generated-profile-skill-recommendations</li>
+  <li>LinkedIn Premium Career: https://premium.linkedin.com/careers/compare-plans · https://tech.co/news/how-much-linkedin-premium-cost-worth-it</li>
+  <li>Tes minat bakat Guru Inovatif: https://guruinovatif.id/tes-minat-bakat/katalog-paket · Teman Bakat: https://apps.apple.com/id/app/teman-bakat/id1588358323</li>
+  <li>Pemuda bekerja tidak sesuai pendidikan (BPS Sakernas 2024): https://data.goodstats.id/statistic/35-pemuda-ri-bekerja-tidak-sesuai-tingkat-pendidikan-YyNTc · https://www.cnbcindonesia.com/research/20251104154304-128-682220/pendidikan-tinggi-upah-rendah-35-pekerja-muda-salah-jurusan</li>
+  <li>TPT lulusan universitas (BPS): https://www.detik.com/edu/detikpedia/d-7902527/List-graduates-with-the · Mei 2026: https://kumparan.com/kumparanbisnis/pengangguran-lulusan-sarjana-tembus-lebih-dari-1-juta-hingga-mei-2026-27vWPkweR9U</li>
+  <li>±1 juta sarjana menganggur (Kemnaker 2025): https://finance.detik.com/berita-ekonomi-bisnis/d-8000227/1-juta-sarjana-menganggur · https://ekonomi.bisnis.com/read/20250707/12/1891177/1-juta-sarjana-menganggur-menaker-itu-tantangan-kita</li>
+  <li>Jumlah mahasiswa 2024: https://data.goodstats.id/statistic/mayoritas-mahasiswa-pilih-s1-jenjang-d1-dan-d2-mulai-ditinggalkan-rJU1j · https://goodstats.id/article/lebih-dari-4-5-juta-mahasiswa-indonesia-berkuliah-di-kampus-swasta-z7QLQ</li>
+</ol>
+<p class="small muted">Sebagian angka statistik dikutip media dari BPS/PDDikti; cocokkan dengan publikasi asli sebelum dipakai dalam dokumen resmi.</p>
+</body>
+</html>

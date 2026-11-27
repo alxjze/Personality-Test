@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Psikologia Career — Pitch Deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --ink:#101d42; --muted:#53627f; --blue:#1467ed; --blue2:#0757d9; --soft:#eaf3ff; --line:#dce8fb; --bg:#f9fbff; --orange:#f28a2e; --green:#1f9d62; --red:#c2410c; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1280px; height: 720px; position: relative; overflow: hidden; background: var(--bg); padding: 56px 72px 64px; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-size: 13px; font-weight: 800; color: var(--blue); letter-spacing: .02em; display: flex; gap: 10px; align-items: center; }
+  .kicker .n { width: 26px; height: 26px; border-radius: 8px; background: var(--blue); color: #fff; display: grid; place-items: center; font-size: 12px; }
+  h1, h2, h3 { margin: 0; letter-spacing: -0.04em; }
+  h2 { font-size: 38px; line-height: 1.12; font-weight: 850; margin-top: 12px; max-width: 1080px; }
+  h2 em { font-style: normal; color: var(--blue); }
+  .sub { color: var(--muted); font-size: 17px; line-height: 1.55; margin-top: 10px; max-width: 980px; }
+  .body { flex: 1; margin-top: 28px; min-height: 0; }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 22px; display: flex; justify-content: space-between; font-size: 11px; color: #8a96ad; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 850; letter-spacing: -.05em; font-size: 15px; color: var(--ink); }
+  .mark { width: 24px; height: 24px; border-radius: 8px 8px 8px 3px; transform: rotate(-8deg); background: linear-gradient(145deg,#32a5ff,#0754dc); display: grid; place-items: center; }
+  .mark svg { transform: rotate(8deg); }
+  .brand b { color: var(--blue); font-weight: 850; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; box-shadow: 0 9px 24px rgba(27,71,133,.05); }
+  .grid { display: grid; gap: 18px; }
+  .g2 { grid-template-columns: 1fr 1fr; } .g3 { grid-template-columns: repeat(3,1fr); } .g4 { grid-template-columns: repeat(4,1fr); }
+  .big { font-size: 46px; font-weight: 900; letter-spacing: -0.05em; color: var(--blue); line-height: 1; }
+  .label { font-size: 15px; font-weight: 700; margin-top: 10px; line-height: 1.35; }
+  .src { font-size: 11px; color: #8a96ad; margin-top: 10px; line-height: 1.4; }
+  .note { font-size: 12px; color: var(--muted); }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--soft); color: var(--blue2); }
+  .pill.warn { background: #fff4e5; color: #9a4b00; border: 1px solid #f6d7a8; }
+  ul.clean { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  ul.clean li { display: flex; gap: 10px; font-size: 15px; line-height: 1.45; }
+  ul.clean li::before { content: ""; flex: 0 0 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--blue); }
+  .shot { border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 14px 30px rgba(28,82,164,.14); width: 100%; display: block; object-fit: cover; object-position: top; background: #fff; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #e6eefb; vertical-align: middle; }
+  th { font-size: 12px; color: var(--muted); font-weight: 700; background: #f3f8ff; }
+  td.c, th.c { text-align: center; }
+  tr.us td { background: #eef5ff; font-weight: 700; }
+  .sym { font-size: 14px; font-weight: 800; color: var(--muted); }
+  .dot { display:inline-block; width:14px; height:14px; border-radius:50%; border:2px solid var(--ink); vertical-align:middle; }
+  .dot.full { background: var(--ink); } .dot.half { background: linear-gradient(90deg, var(--ink) 50%, #fff 50%); } .dot.none { background:#fff; border-color:#a8b3c7; }
+  /* Cover */
+  .cover { background: radial-gradient(ellipse at 78% 30%, rgba(173,215,255,.75), transparent 46%), linear-gradient(117deg,#edf5ff 0%,#e3f1ff 55%,#f2f8ff 100%); padding: 64px 72px; }
+  .cover h1 { font-size: 76px; line-height: .98; letter-spacing: -.065em; font-weight: 900; margin-top: 26px; }
+  .cover h1 span { color: var(--blue); }
+  .dark { background: #0d1b3e; color: #fff; }
+  .dark h2, .dark .label { color: #fff; } .dark .sub { color: rgba(255,255,255,.75); }
+  .bar-wrap { display: flex; align-items: flex-end; gap: 22px; height: 210px; padding: 0 6px; border-bottom: 2px solid var(--line); }
+  .bar { width: 64px; border-radius: 10px 10px 0 0; position: relative; }
+  .bar span { position: absolute; top: -22px; left: 50%; transform: translateX(-50%); font-size: 12px; font-weight: 800; white-space: nowrap; }
+  .step { display: flex; gap: 14px; align-items: flex-start; }
+  .step .num { flex: 0 0 34px; height: 34px; border-radius: 11px; background: var(--blue); color: #fff; font-weight: 850; display: grid; place-items: center; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="slide cover">
+  <div class="brand" style="font-size:20px"><span class="mark" style="width:30px;height:30px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M6 17.7 8.1 7.6a2.6 2.6 0 0 1 4.1-1.6l4.2 3.2a2.4 2.4 0 0 1-.7 4.2l-5.6 1.7" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Psikologia <b>Career</b></div>
+  <div style="display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;flex:1">
+    <div>
+      <span class="pill" style="background:#fff;border:1px solid #c8defe">Psikologi × Karier × Teknologi</span>
+      <h1>Kenali Potensimu.<br><span>Bangun Kariermu.</span></h1>
+      <p class="sub" style="font-size:19px;color:#394968;max-width:520px">Platform pengembangan karier untuk mahasiswa dan fresh graduate: dari mengenal diri sampai siap wawancara, dalam satu alur.</p>
+      <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
+        <span class="pill">Pitch Deck · Pre-seed</span>
+        <span class="pill">MVP live: psikologia-career.vercel.app</span>
+      </div>
+    </div>
+    <img class="shot" src="mockups/01-landing.jpg" style="height:380px;transform:rotate(1deg)" alt="Halaman depan Psikologia Career">
+  </div>
+  <div class="foot"><span>Psikologia Career · psikologia.id</span><span>[Nama Pendiri] · Mata Kuliah Kewirausahaan · November 2026</span></div>
+</section>
+
+<!-- 2. PROBLEM -->
+<section class="slide">
+  <div class="kicker"><span class="n">2</span> Problem</div>
+  <h2>Satu dari tiga anak muda bekerja <em>tidak sesuai</em> pendidikannya — banyak yang mulai berkarier tanpa arah.</h2>
+  <div class="body grid g3">
+    <div class="card"><div class="big">±35%</div><div class="label">pemuda bekerja tidak sesuai tingkat pendidikannya</div><div class="src">BPS, Sakernas 2024 (dikutip GoodStats & CNBC Indonesia Research)</div></div>
+    <div class="card"><div class="big">6,23%</div><div class="label">tingkat pengangguran terbuka lulusan universitas, Februari 2025 — tertinggi di antara jenjang pendidikan per Mei 2026 (6,09%)</div><div class="src">BPS, via detikEdu & Kumparan</div></div>
+    <div class="card"><div class="big">±1 juta</div><div class="label">lulusan perguruan tinggi menganggur pada 2025</div><div class="src">Kemnaker 2025, via detikFinance & Bisnis.com</div></div>
+    <div class="card" style="grid-column:span 3;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <div><div class="label" style="margin:0">1 · Bingung arah</div><p class="note" style="font-size:14px">Tidak tahu minat & nilai kerja sendiri; memilih karier karena ikut-ikutan.</p></div>
+      <div><div class="label" style="margin:0">2 · CV tidak meyakinkan</div><p class="note" style="font-size:14px">Pengalaman ada, tapi tidak ditulis relevan dengan posisi yang dilamar.</p></div>
+      <div><div class="label" style="margin:0">3 · Gugup saat interview</div><p class="note" style="font-size:14px">Jarang berlatih; tidak tahu cara bercerita dengan struktur STAR.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Ketiga masalah perilaku di atas adalah hipotesis yang sedang divalidasi lewat wawancara pengguna.</span><span>02</span></div>
+</section>
+
+<!-- 3. SOLUTION -->
+<section class="slide">
+  <div class="kicker"><span class="n">3</span> Solution</div>
+  <h2>Satu alur terpadu: <em>kenali diri</em>, dapatkan arah, lalu siapkan CV dan interview.</h2>
+  <div class="body grid g4" style="align-items:stretch">
+    <div class="card"><div class="step"><span class="num">1</span><div><div class="label" style="margin:0">Refleksi Karier</div><p class="note" style="font-size:14px">37 pertanyaan tentang minat, keterampilan, lingkungan kerja, nilai, dan tujuan. Bisa dicoba tanpa akun.</p></div></div></div>
+    <div class="card"><div class="step"><span class="num">2</span><div><div class="label" style="margin:0">Laporan Personal</div><p class="note" style="font-size:14px">Kekuatan, preferensi kerja, 3 area karier + contoh peran, dan langkah berikutnya. Bisa diunduh PDF.</p></div></div></div>
+    <div class="card"><div class="step"><span class="num">3</span><div><div class="label" style="margin:0">AI Career Assistant</div><p class="note" style="font-size:14px">Tanya jawab karier yang memakai hasil refleksi sebagai konteks.</p></div></div></div>
+    <div class="card"><div class="step"><span class="num">4</span><div><div class="label" style="margin:0">CV & Interview</div><p class="note" style="font-size:14px">Analisis CV terhadap target posisi + latihan interview dengan feedback STAR.</p></div></div></div>
+    <div class="card" style="grid-column:span 4;background:var(--soft);border-color:#c8defe">
+      <div class="label" style="margin:0">Prinsip produk</div>
+      <ul class="clean" style="grid-template-columns:repeat(3,1fr);margin-top:10px">
+        <li>Panduan eksplorasi, bukan diagnosis atau tes psikologi tervalidasi.</li>
+        <li>Persetujuan eksplisit sebelum data dikirim ke AI; data bisa dihapus kapan saja.</li>
+        <li>AI tidak mengarang pengalaman pengguna di CV.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Psikologia Career</span><span>03</span></div>
+</section>
+
+<!-- 4. PRODUCT -->
+<section class="slide">
+  <div class="kicker"><span class="n">4</span> Product</div>
+  <h2>Produknya sudah berjalan — ini tampilan asli dari MVP.</h2>
+  <div class="body grid" style="grid-template-columns:1fr 1fr 1fr 1fr;gap:16px">
+    <figure style="margin:0"><img class="shot" src="mockups/02-refleksi.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>Refleksi Karier</b> — progres & simpan otomatis</figcaption></figure>
+    <figure style="margin:0"><img class="shot" src="mockups/03-laporan.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>Laporan</b> — gambaran diri & kecenderungan karier</figcaption></figure>
+    <figure style="margin:0"><img class="shot" src="mockups/04-ai-assistant.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>AI Assistant</b> — memakai konteks refleksi</figcaption></figure>
+    <figure style="margin:0"><img class="shot" src="mockups/05-cv-reviewer.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>CV Reviewer</b> — skor estimasi & saran</figcaption></figure>
+    <figure style="margin:0;grid-column:span 2"><img class="shot" src="mockups/06-interview.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>Persiapan Interview</b> — feedback STAR per jawaban</figcaption></figure>
+    <figure style="margin:0;grid-column:span 2"><img class="shot" src="mockups/07-dashboard.jpg" style="height:215px" alt=""><figcaption class="note" style="margin-top:8px"><b>Dashboard</b> — progres pengembangan karier</figcaption></figure>
+  </div>
+  <div class="foot"><span>Fitur AI saat ini berjalan dalam mode "Simulasi" (diberi label di layar) sampai kunci API Gemini free tier dipasang.</span><span>04</span></div>
+</section>
+
+<!-- 5. MARKET -->
+<section class="slide">
+  <div class="kicker"><span class="n">5</span> Market Opportunity</div>
+  <h2>8,47 juta mahasiswa aktif — kami mulai dari mahasiswa tingkat akhir & fresh graduate.</h2>
+  <div class="body" style="display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center">
+    <div style="position:relative;height:400px">
+      <div style="position:absolute;inset:0;margin:auto;width:400px;height:400px;border-radius:50%;background:#d9e9ff;display:flex;align-items:flex-start;justify-content:center;padding-top:28px"><div style="text-align:center"><div style="font-weight:900;font-size:30px;color:var(--blue2)">8,47 jt</div><div class="note">TAM · mahasiswa aktif (2024)</div></div></div>
+      <div style="position:absolute;left:0;right:0;bottom:22px;margin:auto;width:270px;height:270px;border-radius:50%;background:#9ec7ff;display:flex;align-items:flex-start;justify-content:center;padding-top:30px"><div style="text-align:center"><div style="font-weight:900;font-size:26px;color:#0b3a8f">±2,1 jt</div><div class="note" style="color:#0b3a8f">SAM · tingkat akhir (asumsi)</div></div></div>
+      <div style="position:absolute;left:0;right:0;bottom:40px;margin:auto;width:140px;height:140px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;text-align:center"><div><div style="font-weight:900;font-size:22px">50 rb</div><div style="font-size:11px">SOM · target 3 thn</div></div></div>
+    </div>
+    <div class="grid" style="gap:14px">
+      <div class="card"><div class="label" style="margin:0">TAM · 8,47 juta mahasiswa aktif (2024)</div><div class="src" style="margin-top:6px">PDDikti/Kemdiktisaintek via GoodStats: 4,58 jt di PTS + 3,88 jt di PTN. Data 2025 menyebut ±9,9–10,7 jt.</div></div>
+      <div class="card"><div class="label" style="margin:0">SAM · ±2,1 juta mahasiswa tahun akhir</div><div class="src" style="margin-top:6px"><b>Asumsi</b>: ±¼ mahasiswa berada di tahun terakhir (program 4 tahun). Perlu diverifikasi dengan data lulusan per tahun PDDikti.</div></div>
+      <div class="card"><div class="label" style="margin:0">SOM · 50.000 pengguna terdaftar dalam 3 tahun</div><div class="src" style="margin-top:6px"><b>Target</b>, ≈2,4% dari SAM — dicapai lewat kemitraan kampus & konten.</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Angka TAM bersumber; SAM & SOM adalah asumsi yang harus diverifikasi sebelum dipakai untuk penggalangan dana.</span><span>05</span></div>
+</section>
+
+<!-- 6. BUSINESS MODEL -->
+<section class="slide">
+  <div class="kicker"><span class="n">6</span> Business Model</div>
+  <h2>Freemium untuk mahasiswa, <em>lisensi kampus</em> untuk skala.</h2>
+  <div class="body grid g3">
+    <div class="card"><span class="pill">Gratis</span><div class="big" style="font-size:34px;margin-top:14px">Rp0</div><ul class="clean" style="margin-top:16px"><li>Refleksi & laporan karier</li><li>AI Assistant dengan kuota harian</li><li>1 review CV & 1 sesi interview per bulan</li></ul><div class="src">Pintu masuk & sumber akuisisi.</div></div>
+    <div class="card" style="border:2px solid var(--blue)"><span class="pill" style="background:var(--blue);color:#fff">Premium</span><div class="big" style="font-size:34px;margin-top:14px">Rp29.000<span style="font-size:15px;color:var(--muted);font-weight:700"> / bulan</span></div><ul class="clean" style="margin-top:16px"><li>Review CV & latihan interview tanpa batas wajar</li><li>Riwayat & perbandingan versi CV</li><li>Rencana pengembangan 30/60/90 hari</li></ul><div class="src">Harga usulan — diuji dengan price test saat pilot.</div></div>
+    <div class="card"><span class="pill">Kampus (B2B)</span><div class="big" style="font-size:34px;margin-top:14px">Rp15 jt<span style="font-size:15px;color:var(--muted);font-weight:700"> / tahun</span></div><ul class="clean" style="margin-top:16px"><li>Akses Premium untuk mahasiswa satu fakultas/CDC</li><li>Dashboard agregat (anonim) untuk career center</li><li>Workshop bersama psikolog</li></ul><div class="src">Usulan; dashboard kampus masih roadmap.</div></div>
+  </div>
+  <div class="foot"><span>Pembanding harga: LinkedIn Premium Career US$29,99–39,99/bulan · tes minat bakat online ±Rp75.000/paket · Dealls gratis bagi pencari kerja.</span><span>06</span></div>
+</section>
+
+<!-- 7. COMPETITION -->
+<section class="slide">
+  <div class="kicker"><span class="n">7</span> Competition</div>
+  <h2>Pesaing membantu <em>mencari lowongan</em>; kami membantu <em>memahami diri</em> lalu siap melamar.</h2>
+  <div class="body" style="display:grid;grid-template-columns:1.45fr 1fr;gap:26px">
+    <div class="card" style="padding:10px 14px">
+      <table>
+        <tr><th></th><th class="c">Psikologia Career</th><th class="c">Dealls</th><th class="c">Jobstreet · Glints · Kalibrr</th><th class="c">LinkedIn Premium</th><th class="c">Tes minat / psikolog</th></tr>
+        <tr class="us"><td>Refleksi diri berbasis psikologi</td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td></tr>
+        <tr><td>Rekomendasi area karier</td><td class="c"><span class="dot full"></span></td><td class="c sym">?</td><td class="c"><span class="dot none"></span></td><td class="c sym">?</td><td class="c"><span class="dot full"></span></td></tr>
+        <tr><td>AI CV review</td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot half"></span></td><td class="c sym">?</td><td class="c"><span class="dot none"></span></td></tr>
+        <tr><td>Latihan interview + feedback STAR</td><td class="c"><span class="dot full"></span></td><td class="c sym">?</td><td class="c sym">?</td><td class="c sym">?</td><td class="c"><span class="dot none"></span></td></tr>
+        <tr><td>Lowongan kerja</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td></tr>
+        <tr><td>Mentor / psikolog manusia</td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot none"></span></td><td class="c"><span class="dot full"></span></td></tr>
+        <tr><td>Harga bagi pengguna</td><td class="c">Gratis / Rp29rb</td><td class="c">Gratis</td><td class="c">Gratis</td><td class="c">US$30–40/bln</td><td class="c">±Rp75rb+</td></tr>
+      </table>
+      <div class="src" style="margin:8px 4px"><span class="dot full"></span> kuat · <span class="dot half"></span> terbatas · <span class="dot none"></span> tidak ada · ? belum terverifikasi dari sumber publik. Penilaian pesaing berdasarkan klaim publik, bukan uji langsung.</div>
+    </div>
+    <div class="grid" style="gap:14px;align-content:start">
+      <div class="card"><div class="label" style="margin:0">Keunggulan kami</div><ul class="clean" style="margin-top:10px"><li>Satu-satunya alur yang menghubungkan refleksi diri → CV → interview.</li><li>Konteks refleksi dipakai ulang oleh AI di setiap fitur.</li><li>Privasi & persetujuan sebagai fitur, bukan catatan kaki.</li></ul></div>
+      <div class="card" style="background:#fff7ed;border-color:#fbd9b0"><div class="label" style="margin:0">Ancaman terbesar</div><p class="note" style="font-size:14px;margin:8px 0 0">Dealls: gratis, 10 jt+ pengguna (klaim sendiri, Okt 2025), AI CV Reviewer & mentoring. Kami tidak bersaing di lowongan — kami bisa menjadi "langkah sebelum melamar".</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Detail di dokumen Competitive Brief terlampir.</span><span>07</span></div>
+</section>
+
+<!-- 8. MARKETING STRATEGY -->
+<section class="slide">
+  <div class="kicker"><span class="n">8</span> Marketing Strategy</div>
+  <h2>Masuk lewat <em>kampus</em> dan <em>konten</em> — dua kanal, bukan semuanya sekaligus.</h2>
+  <div class="body grid g2">
+    <div class="card"><span class="pill">Kanal 1 · Kampus</span><ul class="clean" style="margin-top:14px"><li>Pilot gratis dengan 3 career center (CDC) / himpunan mahasiswa psikologi.</li><li>Workshop "Kenali Arah Kariermu" — peserta langsung mengisi refleksi.</li><li>Program duta kampus: referral untuk akses Premium.</li></ul></div>
+    <div class="card"><span class="pill">Kanal 2 · Konten</span><ul class="clean" style="margin-top:14px"><li>TikTok & Instagram: bedah CV, contoh jawaban STAR, cerita karier.</li><li>SEO dari situs psikologia.id yang sudah ada (6 tes kepribadian).</li><li>Hasil laporan yang bisa dibagikan sebagai pemantik viral.</li></ul></div>
+    <div class="card" style="grid-column:span 2">
+      <div class="label" style="margin:0">Corong yang diukur</div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px;text-align:center">
+        <div><div class="big" style="font-size:22px">Kunjungan</div><div class="note">landing & konten</div></div>
+        <div><div class="big" style="font-size:22px">Refleksi selesai</div><div class="note">tanpa akun</div></div>
+        <div><div class="big" style="font-size:22px">Daftar</div><div class="note">simpan hasil</div></div>
+        <div><div class="big" style="font-size:22px">Aktif</div><div class="note">CV / interview</div></div>
+        <div><div class="big" style="font-size:22px">Premium</div><div class="note">target konversi 3%</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Metrik utama: jumlah laporan refleksi yang selesai per minggu.</span><span>08</span></div>
+</section>
+
+<!-- 9. TRACTION -->
+<section class="slide">
+  <div class="kicker"><span class="n">9</span> Traction</div>
+  <h2>MVP sudah live dan teruji; langkah berikutnya adalah <em>pengguna pertama</em>.</h2>
+  <div class="body grid g2">
+    <div class="card">
+      <div class="label" style="margin:0">Sudah tercapai</div>
+      <ul class="clean" style="margin-top:12px">
+        <li>MVP berjalan di psikologia-career.vercel.app (React + PHP + MySQL).</li>
+        <li>5 fitur inti berfungsi: refleksi, laporan, AI assistant, CV reviewer, latihan interview.</li>
+        <li>43 tes otomatis backend + 20 skenario uji end-to-end lulus.</li>
+        <li>Aset brand: domain psikologia.id dan situs tes kepribadian yang sudah ada.</li>
+        <li>Siap di-deploy ke Hostinger (hosting milik sendiri).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="label" style="margin:0">Belum tercapai — jujur</div>
+      <ul class="clean" style="margin-top:12px">
+        <li>Belum ada pengguna terdaftar maupun pendapatan.</li>
+        <li>AI masih mode simulasi sampai kunci API dipasang.</li>
+        <li>Kuesioner belum divalidasi secara psikometrik.</li>
+      </ul>
+      <div class="label" style="margin-top:18px">Target 90 hari</div>
+      <ul class="clean" style="margin-top:10px">
+        <li>20 wawancara pengguna untuk memvalidasi masalah.</li>
+        <li>1.000 laporan refleksi selesai · 1 pilot kampus.</li>
+        <li>Price test Premium pada 100 pengguna aktif.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Data per November 2026.</span><span>09</span></div>
+</section>
+
+<!-- 10. FINANCIAL PROJECTION -->
+<section class="slide">
+  <div class="kicker"><span class="n">10</span> Financial Projection</div>
+  <h2>Proyeksi ilustratif: titik impas di <em>tahun ke-3</em> bila konversi 3% dan 15 kampus tercapai.</h2>
+  <div class="body" style="display:grid;grid-template-columns:1fr 1.15fr;gap:26px">
+    <div class="card">
+      <div class="label" style="margin:0 0 30px">Pendapatan vs biaya (juta Rp)</div>
+      <div class="bar-wrap">
+        <div style="display:flex;gap:6px;align-items:flex-end"><div class="bar" style="height:10px;background:var(--blue)"><span>17</span></div><div class="bar" style="height:57px;background:#f4b183"><span>114</span></div></div>
+        <div style="display:flex;gap:6px;align-items:flex-end"><div class="bar" style="height:72px;background:var(--blue)"><span>145</span></div><div class="bar" style="height:116px;background:#f4b183"><span>232</span></div></div>
+        <div style="display:flex;gap:6px;align-items:flex-end"><div class="bar" style="height:200px;background:var(--blue)"><span>399</span></div><div class="bar" style="height:185px;background:#f4b183"><span>369</span></div></div>
+      </div>
+      <div style="display:flex;gap:22px;padding:8px 6px 0;font-size:12px;font-weight:700;color:var(--muted)"><span style="width:134px;text-align:center">Tahun 1</span><span style="width:134px;text-align:center">Tahun 2</span><span style="width:134px;text-align:center">Tahun 3</span></div>
+      <div style="display:flex;gap:16px;margin-top:14px;font-size:12px"><span><b style="color:var(--blue)">■</b> Pendapatan</span><span><b style="color:#f4b183">■</b> Biaya</span></div>
+    </div>
+    <div class="card" style="padding:14px 18px">
+      <table>
+        <tr><th>Asumsi & angka</th><th class="c">Th 1</th><th class="c">Th 2</th><th class="c">Th 3</th></tr>
+        <tr><td>Pengguna terdaftar</td><td class="c">5.000</td><td class="c">20.000</td><td class="c">50.000</td></tr>
+        <tr><td>Pengguna Premium (3%) × 4 bln × Rp29rb</td><td class="c">17,4</td><td class="c">69,6</td><td class="c">174</td></tr>
+        <tr><td>Kampus × Rp15 jt</td><td class="c">0 (pilot)</td><td class="c">75 (5)</td><td class="c">225 (15)</td></tr>
+        <tr style="font-weight:800"><td>Total pendapatan</td><td class="c">17,4</td><td class="c">144,6</td><td class="c">399</td></tr>
+        <tr><td>Tim (paruh waktu → penuh)</td><td class="c">60</td><td class="c">120</td><td class="c">180</td></tr>
+        <tr><td>Pemasaran & pilot kampus</td><td class="c">30</td><td class="c">60</td><td class="c">90</td></tr>
+        <tr><td>AI, hosting & domain</td><td class="c">9</td><td class="c">27</td><td class="c">64</td></tr>
+        <tr><td>Psikolog (validasi) & legal</td><td class="c">15</td><td class="c">25</td><td class="c">35</td></tr>
+        <tr style="font-weight:800"><td>Total biaya</td><td class="c">114</td><td class="c">232</td><td class="c">369</td></tr>
+        <tr style="font-weight:800"><td>Laba / (rugi)</td><td class="c" style="color:var(--red)">(96,6)</td><td class="c" style="color:var(--red)">(87,4)</td><td class="c" style="color:var(--green)">30</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Semua angka dalam juta Rupiah dan merupakan asumsi perencanaan, bukan data aktual. BEP: total pendapatan = total biaya.</span><span>10</span></div>
+</section>
+
+<!-- 11. TEAM -->
+<section class="slide">
+  <div class="kicker"><span class="n">11</span> Team</div>
+  <h2>Tim kecil yang menggabungkan <em>psikologi</em>, <em>produk</em>, dan <em>teknologi</em>.</h2>
+  <div class="body grid g4">
+    <div class="card"><div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#6292dc,#253f82);display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px">A</div><div class="label">[Nama Pendiri]</div><div class="note">Founder · Produk & Strategi</div><p class="note" style="font-size:13px">Membangun psikologia.id dan MVP Psikologia Career.</p></div>
+    <div class="card" style="border-style:dashed"><div style="width:64px;height:64px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--blue);font-weight:900;font-size:26px">+</div><div class="label">Psikolog Advisor</div><div class="note">Dicari · berizin praktik</div><p class="note" style="font-size:13px">Memvalidasi kuesioner & etika layanan.</p></div>
+    <div class="card" style="border-style:dashed"><div style="width:64px;height:64px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--blue);font-weight:900;font-size:26px">+</div><div class="label">Growth & Kemitraan Kampus</div><div class="note">Dicari</div><p class="note" style="font-size:13px">Pilot CDC, duta kampus, konten.</p></div>
+    <div class="card" style="border-style:dashed"><div style="width:64px;height:64px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--blue);font-weight:900;font-size:26px">+</div><div class="label">Engineer</div><div class="note">Paruh waktu</div><p class="note" style="font-size:13px">Integrasi AI produksi & dashboard kampus.</p></div>
+  </div>
+  <div class="foot"><span>Ganti bagian dalam [kurung] dengan nama dan pengalaman tim yang sebenarnya.</span><span>11</span></div>
+</section>
+
+<!-- 12. FUNDING ASK -->
+<section class="slide dark">
+  <div class="kicker" style="color:#8cc2ff"><span class="n">12</span> Funding Ask</div>
+  <h2 style="color:#fff">Kami mencari <span style="color:#8cc2ff">Rp200 juta</span> untuk 18 bulan menuju 20.000 pengguna dan 5 kampus.</h2>
+  <div class="body" style="display:grid;grid-template-columns:1fr 1fr;gap:26px">
+    <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#fff">
+      <div class="label" style="margin:0;color:#fff">Penggunaan dana</div>
+      <div style="display:grid;gap:12px;margin-top:16px">
+        <div><div style="display:flex;justify-content:space-between;font-size:14px"><span>Pemasaran & pilot kampus</span><b>35%</b></div><div style="height:8px;border-radius:8px;background:rgba(255,255,255,.15)"><div style="width:35%;height:100%;border-radius:8px;background:#5eb4ff"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:14px"><span>Produk & validasi bersama psikolog</span><b>30%</b></div><div style="height:8px;border-radius:8px;background:rgba(255,255,255,.15)"><div style="width:30%;height:100%;border-radius:8px;background:#5eb4ff"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:14px"><span>Operasional, AI & hosting</span><b>20%</b></div><div style="height:8px;border-radius:8px;background:rgba(255,255,255,.15)"><div style="width:20%;height:100%;border-radius:8px;background:#5eb4ff"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:14px"><span>Legal & cadangan</span><b>15%</b></div><div style="height:8px;border-radius:8px;background:rgba(255,255,255,.15)"><div style="width:15%;height:100%;border-radius:8px;background:#5eb4ff"></div></div></div>
+      </div>
+      <div class="src" style="color:rgba(255,255,255,.6)">Sumber yang dituju: hibah wirausaha mahasiswa, kompetisi bisnis, dan angel pre-seed.</div>
+    </div>
+    <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#fff">
+      <div class="label" style="margin:0;color:#fff">Tonggak yang dibuka</div>
+      <ul class="clean" style="margin-top:14px;color:#e6efff"><li>Kuesioner tervalidasi bersama psikolog.</li><li>20.000 pengguna terdaftar & konversi Premium ≥3%.</li><li>5 kampus berbayar.</li><li>AI produksi dengan biaya per pengguna terukur.</li></ul>
+      <div style="margin-top:26px;padding:18px;border-radius:16px;background:#fff;color:var(--ink)"><div style="font-weight:850;font-size:18px;letter-spacing:-.03em">Mari bantu mahasiswa memulai karier dengan arah yang jelas.</div><div class="note" style="margin-top:6px">Coba sekarang: psikologia-career.vercel.app · psikologia.id</div></div>
+    </div>
+  </div>
+  <div class="foot" style="color:rgba(255,255,255,.5)"><span>Besaran dana dan alokasi adalah usulan yang dapat disesuaikan.</span><span>12</span></div>
+</section>
+
+<!-- APPENDIX A: UVP + BMC -->
+<section class="slide">
+  <div class="kicker"><span class="n">A</span> Lampiran · UVP & Business Model Canvas</div>
+  <h2 style="font-size:30px">UVP: arah karier yang dipahami sendiri, lalu langsung diubah menjadi CV dan jawaban interview yang lebih kuat.</h2>
+  <div class="body" style="display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr .8fr;gap:10px;font-size:12.5px">
+    <div class="card" style="grid-row:span 2;padding:14px"><b>Key Partners</b><p class="note">Career center kampus, himpunan mahasiswa, psikolog berizin, penyedia AI (Gemini/Groq), Hostinger.</p></div>
+    <div class="card" style="padding:14px"><b>Key Activities</b><p class="note">Pengembangan produk, validasi kuesioner, konten, kemitraan kampus.</p></div>
+    <div class="card" style="grid-row:span 2;padding:14px;border:2px solid var(--blue)"><b>Value Propositions</b><p class="note">Refleksi diri → laporan → AI → CV & interview dalam satu alur; bahasa Indonesia; privasi terjaga; gratis untuk mulai.</p></div>
+    <div class="card" style="padding:14px"><b>Customer Relationships</b><p class="note">Swalayan + AI, dashboard progres, komunitas & workshop.</p></div>
+    <div class="card" style="grid-row:span 2;padding:14px"><b>Customer Segments</b><p class="note">Mahasiswa tingkat akhir, fresh graduate, profesional awal (20–27 thn); career center kampus (B2B).</p></div>
+    <div class="card" style="padding:14px"><b>Key Resources</b><p class="note">Platform & bank pertanyaan, brand psikologia.id, data hasil (anonim, dengan izin).</p></div>
+    <div class="card" style="padding:14px"><b>Channels</b><p class="note">Web app, TikTok/Instagram, SEO, workshop kampus, duta kampus.</p></div>
+    <div class="card" style="grid-column:span 2;padding:14px"><b>Cost Structure</b><p class="note">Tim, biaya AI per permintaan, hosting & domain, pemasaran, honor psikolog, legal.</p></div>
+    <div class="card" style="grid-column:span 3;padding:14px"><b>Revenue Streams</b><p class="note">Langganan Premium Rp29.000/bulan; lisensi kampus Rp15 juta/tahun; workshop berbayar (opsional).</p></div>
+  </div>
+  <div class="foot"><span>Lampiran</span><span>A</span></div>
+</section>
+
+<!-- APPENDIX B: SWOT + RISK -->
+<section class="slide">
+  <div class="kicker"><span class="n">B</span> Lampiran · SWOT & Risiko</div>
+  <h2 style="font-size:30px">Risiko terbesar adalah <em>adopsi</em> dan <em>kepercayaan</em> — keduanya punya mitigasi yang jelas.</h2>
+  <div class="body" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+    <div class="grid g2" style="gap:10px">
+      <div class="card" style="padding:14px"><b style="color:var(--green)">Strengths</b><p class="note">Alur terpadu; MVP sudah jalan; brand psikologia.id; biaya awal rendah.</p></div>
+      <div class="card" style="padding:14px"><b style="color:var(--red)">Weaknesses</b><p class="note">Belum ada pengguna; kuesioner belum tervalidasi; tim kecil; tanpa lowongan kerja.</p></div>
+      <div class="card" style="padding:14px"><b style="color:var(--blue)">Opportunities</b><p class="note">35% pemuda salah-cocok pendidikan; AI generatif makin murah; career center butuh alat digital.</p></div>
+      <div class="card" style="padding:14px"><b style="color:#9a4b00">Threats</b><p class="note">Dealls & job board menambah fitur serupa gratis; ChatGPT sebagai pengganti; regulasi data pribadi.</p></div>
+    </div>
+    <div class="card" style="padding:12px 16px">
+      <table>
+        <tr><th>Risiko</th><th>Mitigasi</th></tr>
+        <tr><td>Persaingan dari platform gratis</td><td>Fokus pada refleksi diri & kemitraan kampus, bukan lowongan.</td></tr>
+        <tr><td>Pengguna tidak mau bayar</td><td>B2B kampus sebagai sumber utama; price test sebelum skala.</td></tr>
+        <tr><td>Biaya AI naik</td><td>Penyedia dapat diganti (Gemini/Groq/OpenAI/Anthropic); kuota per pengguna.</td></tr>
+        <tr><td>Klaim psikologis berlebihan</td><td>Disclaimer jelas; validasi bersama psikolog berizin.</td></tr>
+        <tr><td>Kebocoran data</td><td>Persetujuan eksplisit, hapus data mandiri, CV disimpan privat; patuh UU PDP.</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Lampiran</span><span>B</span></div>
+</section>
+
+<!-- APPENDIX C: SOURCES -->
+<section class="slide">
+  <div class="kicker"><span class="n">C</span> Lampiran · Sumber data</div>
+  <h2 style="font-size:30px">Sumber angka di deck ini</h2>
+  <div class="body card" style="font-size:13px;line-height:1.7">
+    <ol style="margin:0;padding-left:18px">
+      <li>Jumlah mahasiswa 2024 (8,47 juta; PTS 4,58 juta, PTN 3,88 juta) — GoodStats, mengutip PDDikti: data.goodstats.id/statistic/mayoritas-mahasiswa-pilih-s1-jenjang-d1-dan-d2-mulai-ditinggalkan-rJU1j · goodstats.id/article/lebih-dari-4-5-juta-mahasiswa-indonesia-berkuliah-di-kampus-swasta-z7QLQ</li>
+      <li>TPT lulusan universitas 6,23% (Feb 2025) & 6,09% (Mei 2026) — BPS via detik.com/edu/detikpedia/d-7902527 · kumparan.com (pengangguran lulusan sarjana Mei 2026)</li>
+      <li>±1,01 juta lulusan universitas menganggur (2025) — Kemnaker via finance.detik.com/berita-ekonomi-bisnis/d-8000227 · ekonomi.bisnis.com/read/20250707/12/1891177</li>
+      <li>±35% pemuda bekerja tidak sesuai tingkat pendidikan — BPS Sakernas 2024 via data.goodstats.id/statistic/35-pemuda-ri-bekerja-tidak-sesuai-tingkat-pendidikan-YyNTc · cnbcindonesia.com/research/20251104154304-128-682220</li>
+      <li>Dealls: 10 juta+ pengguna, mentoring gratis, AI CV Reviewer — dealls.com/pengembangan-karir/dealls-lampaui-10-juta-pengguna (rilis Dealls) · dealls.com/about</li>
+      <li>LinkedIn Premium Career US$29,99–39,99/bulan — premium.linkedin.com/careers/compare-plans · tech.co/news/how-much-linkedin-premium-cost-worth-it</li>
+      <li>Tes minat bakat online ±Rp75.000/paket — guruinovatif.id/tes-minat-bakat/katalog-paket</li>
+      <li>Fitur AI Jobstreet/Glints/Kalibrr — id.jobstreet.com/about/news/article/ai-powered-platform-launch · en.dailysocial.id/post/glints-ai-recruitment-platform · kalibrr.id/blog/whats-new-on-kalibrr-ai-generated-profile-skill-recommendations</li>
+    </ol>
+    <p class="note" style="margin-top:14px">Beberapa angka dikutip media dari BPS/PDDikti; sebelum presentasi resmi, cocokkan dengan publikasi asli BPS (Sakernas) dan Statistik Pendidikan Tinggi.</p>
+  </div>
+  <div class="foot"><span>Riset per 27 November 2026</span><span>C</span></div>
+</section>
+
+</body>
+</html>
